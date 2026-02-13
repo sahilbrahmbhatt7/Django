@@ -1,0 +1,9 @@
+<h2>Add Employee</h2>
+
+<form method="post" action="/insert/">
+    {% csrf_token %}
+    Name: <input type="text" name="name"><br>
+    Salary: <input type="text" name="salary"><br>
+    Department: <input type="text" name="department"><br>
+    <input type="submit" value="Save">
+</form>
