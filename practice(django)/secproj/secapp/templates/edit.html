@@ -1,0 +1,12 @@
+<h2>edit student</h2>
+
+<form  method="post" action="/update/{{data.id}}">
+
+    {% csrf_token %}
+
+    name=<input type="text" value="{{data.name}}"><br>
+    age=<input type="text" value="{{age}}"><br>
+    email=<input type="text" value="{{data.email}}"><br>
+
+    <input type="submit" value="update" >
+</form>

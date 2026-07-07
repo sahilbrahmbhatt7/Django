@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Book List</title>
+</head>
+<body>
+
+<h2>Book List</h2>
+
+<a href="/add/">Add Book</a><br><br>
+
+<table border="1">
+<tr>
+    <th>Name</th>
+    <th>Author</th>
+    <th>Price</th>
+    <th>Stock</th>
+    <th>Action</th>
+</tr>
+
+{% for book in books %}
+<tr>
+    <td>{{ book.name }}</td>
+    <td>{{ book.author }}</td>
+    <td>{{ book.price }}</td>
+    <td>{{ book.stock }}</td>
+    <td>
+        <a href="/edit/{{ book.id }}">Edit</a>
+        |
+        <a href="/delete/{{ book.id }}">Delete</a>
+    </td>
+</tr>
+{% endfor %}
+
+</table>
+
+<br>
+<a href="/home/">Back to Dashboard</a>
+
+</body>
+</html>

@@ -1,0 +1,52 @@
+{% extends 'layout.html' %}
+{% load static %}
+
+{% block title %}Home{% endblock %}
+
+{% block content %}
+
+<!-- HERO SECTION -->
+<section class="hero">
+    <div class="hero-text">
+        <h1>Welcome to My Website</h1>
+        <p>
+            Build fast, scalable, and modern web applications using Django.
+            Learn, create, and grow with clean architecture.
+        </p>
+        <a href="/myapp/about" class="btn-primary">Learn More</a>
+    </div>
+</section>
+
+<!-- FEATURES SECTION -->
+<section class="features">
+    <h2>Why Choose Us?</h2>
+
+    <div class="feature-grid">
+        <div class="feature-card">
+            <h3>🚀 Fast Development</h3>
+            <p>Django helps you build applications faster with less code.</p>
+        </div>
+
+        <div class="feature-card">
+            <h3>🔒 Secure</h3>
+            <p>Built-in security features protect against common attacks.</p>
+        </div>
+
+        <div class="feature-card">
+            <h3>⚙️ Scalable</h3>
+            <p>Easily scale from small projects to large enterprise apps.</p>
+        </div>
+    </div>
+</section>
+
+<!-- ABOUT PREVIEW -->
+<section class="about-preview">
+    <h2>About This Project</h2>
+    <p>
+        This Django project demonstrates template inheritance, static files,
+        clean URL routing, and reusable components.
+    </p>
+    <a href="/myapp/contact" class="btn-secondary">Contact Us</a>
+</section>
+
+{% endblock %}

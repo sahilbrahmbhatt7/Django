@@ -1,0 +1,11 @@
+<h2>Delete Product</h2>
+
+<p>Are you sure you want to delete {{ p.name }}?</p>
+
+<form method="post">
+    {% csrf_token %}
+    <button type="submit">Yes</button>
+</form>
+
+<br>
+<a href="/home/">Cancel</a>

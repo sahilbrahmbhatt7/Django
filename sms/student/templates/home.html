@@ -1,0 +1,22 @@
+<h1>Student List</h1>
+
+<a href="/add/">Add Student</a>
+
+<table border="1">
+<tr>
+    <th>Name</th>
+    <th>Age</th>
+    <th>Email</th>
+    <th>Action</th>
+</tr>
+
+{% for i in data %}
+<tr>
+    <td>{{ i.name }}</td>
+    <td>{{ i.age }}</td>
+    <td>{{ i.email }}</td>
+    <td><a href="/delete/{{ i.id }}">Delete</a></td>
+    <td><a href="/update/{{ i.id }}">Edit</a></td>
+</tr>
+{% endfor %}
+</table>

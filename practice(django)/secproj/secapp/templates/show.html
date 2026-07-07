@@ -1,0 +1,33 @@
+<h1>student list</h1>
+
+<form  method="get">
+    <input type="text" name="search" placeholder="search">
+    <input type="submit" value="search">
+</form>
+
+<a href="/add/">add student</a>
+
+<table border="1">
+
+    <tr>
+        <th>name</th>
+        <th>age</th>
+        <th>email</th>
+        <th>action</th>
+    </tr>
+    {% for i in data %}
+
+    <tr>
+        <td>{{i.name}}</td>
+        <td>{{i.age}}</td>
+        <td>{{i.email}}</td>
+
+        <td>
+            <a href="/delete/{{i.id}}">delete</a>
+            <a href="edit/{{i.id}}">edit 
+
+            </a>
+        </td>
+    </tr>
+    { % endfor % }
+</table>

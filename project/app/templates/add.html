@@ -1,0 +1,7 @@
+<form method="post" action="/insert/">
+    {% csrf_token %}
+    Name: <input type="text" name="name"><br>
+    Age: <input type="text" name="age"><br>
+    Email: <input type="email" name="email"><br>
+    <input type="submit" value="Save">
+</form>

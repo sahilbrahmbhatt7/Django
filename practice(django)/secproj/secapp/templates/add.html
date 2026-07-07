@@ -1,0 +1,14 @@
+<h2>add student</h2>
+
+<form  method="post" action="/insert/">
+
+    {% csrf_token %}
+
+    name=<input type="text" name="name"><br>
+    age=<input type="text" name="age"><br>
+    email=<input type="text" name="email">
+
+    <input type="submit" value="save">
+</form>
+
+
