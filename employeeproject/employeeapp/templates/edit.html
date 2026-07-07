@@ -1,0 +1,9 @@
+<h2>Edit Employee</h2>
+
+<form method="post" action="/update/{{ data.id }}/">
+    {% csrf_token %}
+    Name: <input type="text" name="name" value="{{ data.name }}"><br>
+    Salary: <input type="text" name="salary" value="{{ data.salary }}"><br>
+    Department: <input type="text" name="department" value="{{ data.department }}"><br>
+    <input type="submit" value="Update">
+</form>
